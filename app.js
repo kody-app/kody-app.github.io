@@ -57,8 +57,10 @@
     '<path d="M64 62 L78 62" stroke="#F2A93B" stroke-width="10" stroke-linecap="round"/></svg>';
 
   function header(title, sub, backHash) {
-    return '<div class="top"><div class="top-in">' +
-      '<button class="back" id="backBtn" aria-label="رجوع">' + (backHash === null ? '⌂' : '‹') + '</button>' +
+    var lead = backHash === null
+      ? '<div class="back logo" aria-hidden="true">' + LOGO + '</div>'
+      : '<button class="back" id="backBtn" aria-label="رجوع">›</button>';
+    return '<div class="top"><div class="top-in">' + lead +
       '<div style="min-width:0"><div class="top-title">' + esc(title) + '</div>' +
       (sub ? '<div class="top-sub">' + esc(sub) + '</div>' : '') + '</div>' +
       '</div></div>';

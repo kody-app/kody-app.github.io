@@ -1,4 +1,4 @@
-var CACHE = 'kody-v1';
+var CACHE = 'kody-v2';
 var ASSETS = [
   './',
   'index.html',
