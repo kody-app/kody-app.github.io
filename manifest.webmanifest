@@ -1,0 +1,17 @@
+{
+  "name": "كودي — تعلّم بايثون بالعربي",
+  "short_name": "كودي",
+  "description": "أربع كتب بالعربي بتعلّم الأطفال بايثون، وكل كود بيتجرب على الموبايل في نفس اللحظة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF8EE",
+  "theme_color": "#0E7C6B",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
