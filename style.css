@@ -153,9 +153,11 @@ a{color:var(--teal);text-decoration:none}
 .output .out-text{
   margin:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   white-space:pre-wrap;word-break:break-word;color:#EAF6FF;
+  direction:ltr;unicode-bidi:plaintext;text-align:start;
 }
 .output .in-echo{
   font-family:ui-monospace,monospace;color:#8FE3C9;margin:6px 0;white-space:pre-wrap;
+  direction:ltr;unicode-bidi:plaintext;text-align:start;
 }
 .in-row{display:flex;gap:8px;align-items:center;margin:8px 0;flex-wrap:wrap}
 .in-row label{font-size:14px;color:#FFD98A;flex:1 1 100%}
